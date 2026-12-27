@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 64" shape-rendering="crispEdges">
+<defs>
+<g id="bush"><path fill="#58ae91" d="M0 36V20h4v-7h6V8h9V3h14v4h6v7h8v8h5v14z"/><path fill="#92d981" d="M0 30V20h4v-7h6V8h9V3h14v4h6v5H22v5h-7v6H6v7z"/><path fill="#cef086" d="M10 10h8v3h-8zm10-6h9v3h-9z"/></g>
+<g id="reed"><path fill="#39796e" d="M0 0h2v22H0z"/><path fill="#ad6547" d="M-1 1h4v9h-4z"/></g>
+</defs>
+<use href="#bush" x="-12" y="5"/><use href="#bush" x="28" y="15"/><use href="#bush" x="72" y="22"/><use href="#bush" x="110" y="12"/><use href="#bush" x="154" y="1"/>
+<path fill="#378a78" d="M0 30h9v-6h14v4h19v4h23v4h48v-4h18v-6h19v5h13v-9h22v7h15v14H0z"/>
+<use href="#reed" x="151" y="17"/><use href="#reed" x="158" y="11"/><use href="#reed" x="35" y="15"/>
+<path fill="#b9f4cc" d="M0 39h200v25H0z"/><path fill="#66cbd1" d="M0 42h200v22H0z"/>
+<path fill="#a3e9d6" d="M0 44h77v2H0zm120 1h50v2h-50zM19 55h36v2H19zm58-5h23v2H77zm90 9h26v2h-26z"/>
+<path fill="#fffbd5" d="M28 48h18v1H28zm26-3h12v1H54zm52 12h22v2h-22zm30-5h7v1h-7zm46-5h13v1h-13z"/>
+</svg>
